@@ -1,0 +1,105 @@
+MIT License
+
+Copyright (c) 2025 Abhishek
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## What This License Means (Simple Terms)
+
+### ✅ You CAN:
+
+- **Use** — Use this software for any purpose (personal, commercial, anything)
+- **Modify** — Change the code however you want
+- **Distribute** — Share it with others
+- **Sublicense** — Include it in your own projects with different licenses
+- **Sell** — Use it in commercial products
+
+### 📋 You MUST:
+
+- **Include License** — Keep this license file in any copies or substantial portions of the software
+- **Include Copyright** — Keep the copyright notice intact
+
+### ❌ You CANNOT:
+
+- **Hold Liable** — Sue or hold the author responsible for any damages or issues
+- **Expect Warranty** — There's no warranty; the software is provided "as is"
+
+---
+
+## Why MIT License?
+
+The MIT License is one of the most permissive and widely-used open source licenses. It was chosen because:
+
+1. **Simplicity** — Easy to understand and comply with
+2. **Freedom** — Allows maximum flexibility for users
+3. **Compatibility** — Works well with other licenses
+4. **Business-Friendly** — Companies can use it without legal concerns
+5. **Community Standard** — Widely recognized and trusted
+
+---
+
+## Full Legal Text Explained
+
+| Legal Term | Plain English |
+|------------|---------------|
+| "Permission is hereby granted, free of charge" | You don't have to pay anything |
+| "without restriction" | No limits on what you do |
+| "to deal in the Software" | Use it however you want |
+| "subject to the following conditions" | Just follow the simple rules below |
+| "shall be included in all copies" | Keep this license with the code |
+| "PROVIDED AS IS" | No guarantees it works perfectly |
+| "WITHOUT WARRANTY OF ANY KIND" | Author isn't responsible if something breaks |
+| "IN NO EVENT SHALL THE AUTHORS BE LIABLE" | You can't sue the author |
+
+---
+
+## Questions?
+
+**Q: Can I use this in my company's product?**
+A: Yes, absolutely. Just include the license.
+
+**Q: Can I modify the code and sell it?**
+A: Yes. Just keep the license and copyright notice.
+
+**Q: Do I need to open-source my changes?**
+A: No. Unlike GPL, MIT doesn't require you to share modifications.
+
+**Q: Can I remove the original author's name?**
+A: No. Keep the copyright notice intact.
+
+**Q: Can I use this in a closed-source project?**
+A: Yes. MIT is compatible with proprietary software.
+
+---
+
+## Credits
+
+This project was created with the goal of helping recruiters and founders manage their Twitter DMs more efficiently, while respecting user privacy by keeping all processing local.
+
+If you find this useful, consider:
+- ⭐ Starring the repository
+- 🐛 Reporting bugs
+- 💡 Suggesting features
+- 🤝 Contributing code
+
+---
+
+**Thank you for using DM Triage!**
